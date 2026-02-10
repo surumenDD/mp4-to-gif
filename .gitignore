@@ -10,8 +10,9 @@ wheels/
 .venv
 
 # Movies (keep placeholder)
-movie/
+movie/*
 !movie/.gitkeep
 
 # output
-output/
+output/*
+!output/.gitkeep
